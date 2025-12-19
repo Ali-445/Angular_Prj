@@ -1,0 +1,62 @@
+
+<div class="container1">
+
+
+    <a routerLink="/catalog/SmartPhone" routerLinkActive="active" > Smart Phone </a> 
+    <a  routerLink="/catalog/tv"          routerLinkActive="active" > Tv </a> 
+    <a  routerLink="/catalog/tablet"      routerLinkActive="active" >  Tablet </a>
+    <a  routerLink="/catalog/all"         routerLinkActive="active" > All </a> 
+    
+
+</div>
+
+<hr class="c1hr">
+
+
+<div id="father">
+
+<ul>
+
+  @for (product of items_products; track product) {
+    
+    <li [class]="product.itemProduct.productQuantite  > 10 ? 'prd_nor' : 'prd_low'" >
+      <div class="container">
+
+      <img [src]= "product.itemProduct.img_url" alt="img not found ">
+
+       <div>
+        <p>{{product.itemProduct.productTitle}} </p>
+        <p> {{product.itemProduct.productDescription}} </p>
+
+       </div>
+
+       <hr id="revHr">
+
+       <div id="secdiv">
+
+            <p>  {{ product.itemProduct.productPrice}} DH </p>
+
+            <a href="" [routerLink]="['/cart',product.itemProduct.productId]">
+ 
+             <button type="button"  class="btn" (click)="show_details(product)"> Add to cart </button>
+ 
+            </a>  
+             
+       </div>
+            
+      </div>
+
+       <hr>
+      </li>
+    }
+
+  </ul>
+
+</div>
+
+
+ <!-- <app-cart-component [prd_id]="prdct_id" ></app-cart-component> -->
+
+  <!-- <app-product-details-component [show_det]="show_det" [prdct_id]="prdct_id"></app-product-details-component> -->
+
+

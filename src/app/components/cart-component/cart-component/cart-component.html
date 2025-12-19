@@ -1,0 +1,76 @@
+
+
+  <div id="cart">
+        <h1> You Cart </h1>
+  </div>
+
+
+  @if (cart.itemsProduct.length === 0) {
+
+     <div id="noit">
+        <p> You have no items in your cart </p>
+     </div>
+
+  }@else{
+
+     <div id="father">
+
+       <ul>
+   
+         @for (product of cart.itemsProduct; track product) {
+
+           <li [class]="product.Quantite > 10 ? 'prd_nor' : 'prd_low'" >
+
+             <div class="container">
+
+             <div id="imp">
+
+                <img [src]= "product.itemProduct.img_url" alt="img not found ">
+                 
+                <p>
+                   {{product.itemProduct.productTitle}}
+                </p>
+             </div>
+
+       <div id="secdiv">
+
+            <p>  {{ product.itemProduct.productPrice}} DH </p>
+ 
+             <div id="A-R_item">
+
+              <button type="button" (click)="remove_Quantite(product)" > - </button>
+
+              <p> {{product.Quantite}} </p>
+
+              <button type="button" (click)="add_Quantite(product)"> + </button>
+
+              </div>
+           
+            <button type="button" class="btn" (click)="remove_item(product)" > remove</button>
+       </div>
+
+        
+      
+      <!-- <button type="button" class="btn" (click)=""> ajouter au panier</button> -->
+      
+
+      </div>
+
+       
+      </li>
+
+      <hr>
+    }
+
+  </ul>
+
+  <div id="total">
+
+     <h1> Total : {{this.cart.total}} DH</h1>
+
+  </div>
+
+</div>
+  
+
+  }

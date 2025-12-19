@@ -1,0 +1,142 @@
+
+
+
+.container1{
+  display: flex;     
+  /* justify-content: center;       */
+  align-items: center;          
+  width: 900px;
+  height: 50px;
+  gap: 40px;
+  /* margin: auto;                   */
+  margin-left: 50px;
+  padding-left: 24%;
+}
+
+
+
+
+.container1 a{
+
+    display: flex;
+  justify-content: center;
+  align-items: center;
+    width: 100px;
+}
+
+.c1hr{
+
+    width: 890px;
+    margin-left: 130px;
+}
+
+
+.active {
+
+   text-decoration: none;
+   color: rgb(98, 96, 96);
+   border-bottom: 2px solid;
+   border-bottom-color: rgb(219, 40, 40);
+   margin-bottom: 7px;
+   padding-bottom: 5px;
+
+}
+
+
+.prd_nor{
+
+color: blue;
+margin-bottom: 30px;
+
+}
+
+
+.prd_low{
+
+color: red;
+margin-bottom: 30px;
+
+}
+
+a{
+
+    width: 10px;
+}
+
+
+
+
+#father{
+
+    margin-left: 140px;
+    margin-top: 30px;
+}
+
+#father hr{
+
+     width: 800px; 
+     margin-left: -1px; 
+     margin-top: 10px;
+}
+
+#father #secdiv{
+
+    /* display: flex;
+
+    flex-direction: column;
+
+    justify-content: left;
+
+    align-items: left; */
+
+    margin-left: -28px;
+
+    padding-left: 20px;
+}
+
+#secdiv p{
+
+    color: black;
+}
+
+#secdiv button{
+
+    width: 80px;
+    height: 38px;
+}
+
+
+.container {
+
+     display: flex; 
+     flex-direction: row; 
+     justify-content: left;
+      align-items: center;
+      margin-top: -10px;
+      /* margin-right: 200px; */
+    
+}
+
+.container img{
+
+    height:  140px;
+
+    width:  140px;
+}
+
+.container div {
+
+    width: 220px;
+
+    margin-left: 30px;
+}
+
+
+#father #revHr{
+ 
+     transform: rotate(90deg);
+    width: 160px;
+    margin-left: 110px;
+    margin-right: 0;
+}
+

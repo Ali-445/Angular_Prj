@@ -1,0 +1,61 @@
+
+
+<div class="container1">
+
+     <a href="" routerLink="/home/SmartPhone" routerLinkActive="active" > Smart Phone </a> 
+     <a href="" routerLink="/home/tv"         routerLinkActive="active" >            Tv       </a>                  
+     <a href="" routerLink="/home/tablet"     routerLinkActive="active" >       Tablet    </a>         
+     <a href="" routerLink="/home/all"        routerLinkActive="active">          All       </a>                
+
+</div>
+
+<hr class="c1hr">
+
+
+  @if(items_products.length != 0){
+
+<div  [class] = "One_cat === true ? 'One_cat' : 'container2'">
+  
+      @for (product of items_products ;track product){
+
+          @if(product.itemProduct.productType === "SmartPhone"){
+
+             <a  href="" [class]="product.itemProduct.productQuantite  > 10 ? 'prd_nor' : 'prd_low' " class="phone" [routerLink]="['/catalog',product.itemProduct.productType,product.itemProduct.productId]">
+               
+               <img [src]="product.itemProduct.img_url" alt="image not found">
+
+               <p> {{product.itemProduct.productTitle}}</p>
+
+             </a>
+
+            }@else if(product.itemProduct.productType === "tablet"){
+   
+              <a  href="" [class]="product.itemProduct.productQuantite  > 10 ? 'prd_nor' : 'prd_low' " class="tablet" [routerLink]="['/catalog',product.itemProduct.productType,product.itemProduct.productId]">
+               
+               <img [src]="product.itemProduct.img_url" alt="image not found">
+
+               <p> {{product.itemProduct.productTitle}}</p>
+
+              </a>
+
+
+            }@else{
+
+             <a href="" routerLink="/catalog" [class]="product.itemProduct.productQuantite > 10 ? 'prd_nor' : 'prd_low'" class="tv" [routerLink]="['/catalog',product.itemProduct.productType,product.itemProduct.productId]">
+               
+               <img [src]="product.itemProduct.img_url" alt="image not found">
+
+                <p> {{product.itemProduct.productTitle}}</p>
+
+             </a>
+
+            }
+
+             
+      }
+      
+
+</div>
+
+
+  }
